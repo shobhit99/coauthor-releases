@@ -1,13 +1,35 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Coauthor</title>
         <link>https://github.com/shobhit99/coauthor-releases/releases</link>
         <description>Software updates for Coauthor for Mac</description>
         <language>en</language>
+        <item>
+            <title>0.1.1</title>
+            <pubDate>Sun, 13 Dec 2026 02:24:46 +0530</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Coauthor 0.1.1</h3>
+<ul>
+<li>Track downloads from the menu bar. A yellow arrow appears on Pip while a model downloads. Open the menu or the Settings sidebar to see progress and jump to Models.</li>
+<li>Gemma 4 E2B now downloads from CloudFront first, with Hugging Face as a fallback. Other models still use Hugging Face.</li>
+<li>Choose whether suggestions use web page text and screen text during setup. Both options start on for new installations. Existing preferences are preserved.</li>
+<li>Screen Recording is optional. Coauthor asks for access only when you click Grant Access.</li>
+<li>Onboarding stays within 1,200 points on wide displays. In Settings, scrolling content fades beneath the title and navigation buttons.</li>
+<li>The Subscription tab now has a single Upgrade button that opens checkout with Coauthor Lifetime selected.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/shobhit99/coauthor-releases/releases/download/v0.1.1/Coauthor-0.1.1.dmg" length="9214552" type="application/octet-stream" sparkle:edSignature="WOeCOyHiouvuqBv77CYOvGHgkuqsNpJ+rexUb8ci65cxjWK8DyHTg0RqOIC+9H9qa5OtMkiD97zTK+W65ljBCw=="/>
+        </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: rJDJiQZgI2D1hs+SlGKt4tIl5grWOGLU9olkUi60wBOQeX/96yYTdlQoDycF60DONYi/FQ2LVkmmig4tcStTDw==
-length: 628
+</rss>
+<!-- sparkle-signatures:
+edSignature: BdRsjjnXsKQBxC4dSMhH8rKPy/T4WQe4Nw1VEBMuYnUD0uzea/l97BrtxNEBRlG29xUGsPepISyvQ1qSc8gMDw==
+length: 2231
 -->
