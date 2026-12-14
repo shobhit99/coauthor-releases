@@ -6,12 +6,28 @@
 
 ## Install
 
-1. Open [Releases](https://github.com/shobhit99/coauthor-releases/releases) and download **Coauthor.dmg** from the latest release under **Assets**.
-2. Open the disk image, drag **Coauthor** to **Applications**, then launch it from there.
-3. Follow the welcome screens to grant Accessibility and Input Monitoring access. Screen Recording is optional and provides context from your screen.
-4. Choose a model. The recommended model downloads separately, so allow time for the download to finish.
+[Download Coauthor.dmg](https://github.com/shobhit99/coauthor-releases/releases/latest/download/Coauthor.dmg) or install with Homebrew.
+
+```sh
+brew install --cask shobhit99/tap/coauthor
+```
+
+1. If you downloaded the disk image, open it and drag **Coauthor** into **Applications**.
+2. Launch **Coauthor** from **Applications**. Follow the welcome screens to grant Accessibility and Input Monitoring access. Screen Recording is optional and provides context from your screen.
+3. Choose a model. The recommended model downloads separately, so allow time for the download to finish.
 
 After setup, open Coauthor from the menu bar to pause suggestions, change models, or exclude apps and websites.
+
+## New in [Coauthor 0.1.2](releases/0.1.2.md)
+
+### [Writing in 13 languages](releases/0.1.2.md#writing-in-13-languages)
+
+In **Settings → General → Writing language**, choose **Automatic** to detect your language as you type or pick a preferred language. Coauthor adapts when you switch languages.
+
+### Models and vocabulary
+
+- **Use my own model file** in **Settings → Models** lets you select a compatible GGUF file without moving it.
+- **iCloud Sync** is optional. To share learned words, turn it on in Settings on each Mac signed in to the same Apple Account. If you use **Select Folder…**, choose the same private iCloud Drive folder on each Mac. Coauthor stores vocabulary in readable files, so keep the folder private.
 
 ## Keyboard shortcuts
 
