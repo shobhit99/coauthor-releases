@@ -9,6 +9,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Software updates for Coauthor for Mac</description>
         <language>en</language>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Tue, 15 Dec 2026 04:37:28 +0530</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Coauthor 0.1.2</h3>
+<ul>
+<li>Turn on iCloud Sync in Settings to combine learned words and custom spellings across your Macs. Forgetting a word on one Mac leaves it on the others.</li>
+<li>If Coauthor can’t find iCloud Drive, use Select Folder… to choose the same private iCloud Drive folder on each Mac. Click Refresh to check it right away.</li>
+<li>Let Coauthor detect your writing language or choose one of 13 preferred languages in Settings → General. Coauthor follows along when you switch languages.</li>
+<li>Adjust Temperature for more predictable wording or more variety.</li>
+<li>Suggestions continue more reliably after you accept text. Coauthor can also catch recent typos after you press Space, including in UpNote.</li>
+<li>Coauthor skips recognized search fields and rechecks the active field before suggesting or learning words.</li>
+<li>Use a compatible GGUF model from its current folder. In Settings → Models, expand “Use my own model file” and choose the matching model and file.</li>
+<li>Hide the mascot while typing in Settings → General without hiding suggestions or the menu bar icon.</li>
+<li>Custom instructions now show when your edits are saved and ready for suggestions.</li>
+<li>Fixed a layout issue that could hide the top of the first row in Settings.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/shobhit99/coauthor-releases/releases/download/v0.1.2/Coauthor-0.1.2.dmg" length="9377671" type="application/octet-stream" sparkle:edSignature="J3DC+U1skyR1MDl3XQzne3weWFZ9lxbzav8rC5mO9Sf3Xx5sDQUWrgR36yCHxhZwddU+FmGZFgusuf5vWfh0Ag=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Sun, 13 Dec 2026 02:24:46 +0530</pubDate>
             <sparkle:version>10</sparkle:version>
@@ -30,6 +53,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: BdRsjjnXsKQBxC4dSMhH8rKPy/T4WQe4Nw1VEBMuYnUD0uzea/l97BrtxNEBRlG29xUGsPepISyvQ1qSc8gMDw==
-length: 2231
+edSignature: EW9r8fmilm1G5NbYA2+bXPM/TEFbeF25HqZzthcelXsTZvDH1L7PC8Nl23OS31R0yrfNkI3wrLVvG7LOUwTdBw==
+length: 4286
 -->
