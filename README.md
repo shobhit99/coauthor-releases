@@ -20,7 +20,12 @@ After setup, open Coauthor from the menu bar to pause suggestions, change models
 
 ## New in [Coauthor 0.1.2](releases/0.1.2.md)
 
-- **Writing language** in **Settings → General** lets you pick a preferred language or detect it as you type.
+### [Writing in 13 languages](releases/0.1.2.md#writing-in-13-languages)
+
+In **Settings → General → Writing language**, choose **Automatic** to detect your language as you type or pick a preferred language. Coauthor adapts when you switch languages.
+
+### Models and vocabulary
+
 - **Use my own model file** in **Settings → Models** lets you select a compatible GGUF file without moving it.
 - **iCloud Sync** is optional. To share learned words, turn it on in Settings on each Mac signed in to the same Apple Account. If you use **Select Folder…**, choose the same private iCloud Drive folder on each Mac. Coauthor stores vocabulary in readable files, so keep the folder private.
 
