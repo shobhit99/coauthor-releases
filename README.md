@@ -18,6 +18,12 @@ brew install --cask shobhit99/tap/coauthor
 
 After setup, open Coauthor from the menu bar to pause suggestions, change models, or exclude apps and websites.
 
+## New in [Coauthor 0.1.3](releases/0.1.3.md)
+
+### [Update channel](releases/0.1.3.md#update-channel)
+
+In **Settings → About → Update channel**, choose **Stable** for the releases for everyone or **Beta** for early builds with the newest changes. Beta builds may have bugs. On Beta you still get every stable release.
+
 ## New in [Coauthor 0.1.2](releases/0.1.2.md)
 
 ### [Writing in 13 languages](releases/0.1.2.md#writing-in-13-languages)
@@ -43,5 +49,7 @@ You can change shortcuts in **Settings → Keyboard**.
 ## Updates
 
 Coauthor uses [Sparkle](https://sparkle-project.org/) to check for updates automatically. To check manually, open the Coauthor menu and choose **Check for Updates…**.
+
+Beta builds appear in the release history as pre-releases. To get them through the app, choose **Beta** in **Settings → About → Update channel**. If you go back to **Stable**, the build you have stays until a newer stable release is out.
 
 This repository hosts the [release history](https://github.com/shobhit99/coauthor-releases/releases), signed installers, and [update feed](https://raw.githubusercontent.com/shobhit99/coauthor-releases/main/appcast.xml).
