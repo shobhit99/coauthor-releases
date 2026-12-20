@@ -9,6 +9,43 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Software updates for Coauthor for Mac</description>
         <language>en</language>
         <item>
+            <title>0.1.4</title>
+            <pubDate>Sun, 20 Dec 2026 16:33:11 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Coauthor 0.1.4 beta (build 14)</h3>
+<h4>Names with accents</h4>
+<ul>
+<li>Coauthor remembers a name the first time you type it in the middle of a sentence, such as Łódź, Włocławek or Chrzanów, and offers it the next time after two letters.</li>
+<li>This works when you write in Dutch, French, Italian, Polish, Portuguese, Russian, Spanish, Swedish, Turkish or Ukrainian. English, German and Hindi work as before.</li>
+</ul>
+<h4>Accents on every keyboard</h4>
+<ul>
+<li>Letters typed with Option and with accent keys now reach Coauthor on every keyboard layout, including Polish Pro, so suggestions follow the text you typed.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/shobhit99/coauthor-releases/releases/download/v0.1.4-beta.14/Coauthor-0.1.4-beta.14.dmg" length="7719558" type="application/octet-stream" sparkle:edSignature="IXT38+TzZfCf7uRdQ3SB4UkuIrjHCMK6Qwa2/zP+0s6jTB+8GfbSNjzxGHID+3qpCeSFQ41NW7bXl+KjcihZCQ=="/>
+        </item>
+        <item>
+            <title>0.1.3</title>
+            <pubDate>Sun, 20 Dec 2026 16:26:13 +0530</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Coauthor 0.1.3</h3>
+<h4>Update channel</h4>
+<ul>
+<li>Choose which updates you get in Settings → About → Update channel. Stable gets the releases for everyone. Beta gets early builds with the newest changes, which may have bugs.</li>
+<li>On Beta you still get every stable release. If you go back to Stable, the build you have stays until a newer stable release is out.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/shobhit99/coauthor-releases/releases/download/v0.1.3/Coauthor-0.1.3.dmg" length="7699456" type="application/octet-stream" sparkle:edSignature="7/iD9psTaVpifdxQ6ku3odvWHxbK49NJjL0VUDpdiAQWWkGbrAsm2EoWOIRdJ8coB8WbWHnvJvpE+iAPG1dVDA=="/>
+        </item>
+        <item>
             <title>0.1.2</title>
             <pubDate>Tue, 15 Dec 2026 04:37:28 +0530</pubDate>
             <sparkle:version>12</sparkle:version>
@@ -64,6 +101,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 4uoGN6+JmsFs28Mx1MvFKWYgLv1TA4UWctfrvIzuxSwiTAEXT18uSOmO/hh0RUunZCTas7KjNlhEX3iKDjdcDg==
-length: 4653
+edSignature: GjCVjjoRYefRHLeQNWOHDRBCcYcl8m4GJCW0CzaAmZfCkphAONOb1LODR0fZQspgsaTZzIBTSjyU/4/y7CqzDw==
+length: 7239
 -->
