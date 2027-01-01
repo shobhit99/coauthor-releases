@@ -10,6 +10,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <item>
             <title>0.1.4</title>
+            <pubDate>Fri, 01 Jan 2027 20:04:45 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Coauthor 0.1.4 beta (build 15)</h3>
+<h4>Names with accents</h4>
+<ul>
+<li>Coauthor remembers a name the first time you type it in the middle of a sentence, such as Łódź, Włocławek or Chrzanów, and offers it the next time after two letters.</li>
+<li>This works when you write in Dutch, French, Italian, Polish, Portuguese, Russian, Spanish, Swedish, Turkish or Ukrainian. English, German and Hindi work as before.</li>
+</ul>
+<h4>Accents on every keyboard</h4>
+<ul>
+<li>Letters typed with Option and with accent keys now reach Coauthor on every keyboard layout, including Polish Pro, so suggestions follow the text you typed.</li>
+</ul>
+<h4>Email addresses</h4>
+<ul>
+<li>Coauthor remembers an email address once you have typed it twice and finishes it for you from then on: after the @, or sooner when the first letters cannot be an ordinary word.</li>
+<li>One press of the accept key takes the whole address.</li>
+<li>Addresses stay on this Mac and are never synced with iCloud. See, add and forget them in Settings → General → Your email addresses.</li>
+<li>A new Suggest emails switch in Settings turns this off.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/shobhit99/coauthor-releases/releases/download/v0.1.4-beta.15/Coauthor-0.1.4-beta.15.dmg" length="7781861" type="application/octet-stream" sparkle:edSignature="C0rXRZ3DkcLpXuVE45M1eFc/exP5e8w1/M3aAfT5XjPTlQd02HhSP5saJW7HYR0cjM8ZxiJfWRNb9S94afP9DQ=="/>
+        </item>
+        <item>
+            <title>0.1.4</title>
             <pubDate>Sun, 20 Dec 2026 16:33:11 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>14</sparkle:version>
@@ -101,6 +129,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: GjCVjjoRYefRHLeQNWOHDRBCcYcl8m4GJCW0CzaAmZfCkphAONOb1LODR0fZQspgsaTZzIBTSjyU/4/y7CqzDw==
-length: 7239
+edSignature: aq+/La7njQ+opF4XhRpNnPcws5k4QjMWUpvtAtioDWdAYKKw5Y4Iq7qgEOI7dQKiN4OVG6s4RYvY2h/C7+0tDw==
+length: 9188
 -->
